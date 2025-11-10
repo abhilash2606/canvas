@@ -65,3 +65,7 @@ To see the real-time collaboration in action, open `http://localhost:3000` in tw
 * **Conflict Resolution:** The current model is "last-write-wins" for strokes. A true global undo/redo can be undone by someone else's new stroke (as designed). There is no complex merging or CRDT implementation.
 * **Scalability:** This solution works well for a small group. For 1000+ users, the "redraw" event would be inefficient. A better approach would be to send "undo" commands referencing stroke IDs or use a different data structure.
 
+## ⏱️ Time Spent
+
+* **Estimated Time:** 3 days
+* **Actual Time Spent:** 2 days
